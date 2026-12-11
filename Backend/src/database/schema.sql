@@ -3,8 +3,7 @@
 -- Aplikasi : Pemesanan Mie Nusantara
 -- =====================================================
 
-CREATE DATABASE IF NOT EXISTS db_mie_nusantara;
-USE db_mie_nusantara;
+
 
 -- 1. USERS
 CREATE TABLE users (

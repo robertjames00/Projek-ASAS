@@ -5,9 +5,9 @@ import db from './config/db';
 
 dotenv.config();
 
-const ADMIN_NAME = 'Admin';
-const ADMIN_EMAIL = 'admin@mie.com';
-const ADMIN_PASSWORD = 'admin123';
+const ADMIN_NAME = 'admin wanto';
+const ADMIN_EMAIL = 'ADMIN_EMAIL';
+const ADMIN_PASSWORD = 'ADMIN_PASSWORD';
 
 const seedAdmin = async () => {
   try {
